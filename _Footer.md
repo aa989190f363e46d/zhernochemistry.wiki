@@ -1,0 +1,1 @@
+Все материалы распространяются по лицензии [CC BY](https://creativecommons.org/licenses/by/4.0/) ![CC BY](https://licensebuttons.net/l/by/3.0/88x31.png)
